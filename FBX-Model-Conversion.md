@@ -5,41 +5,68 @@
 
 ![](https://i.imgur.com/lc1rRei.gif)
 
-3. Drag your *.vrm model into that folder. Wait for the importing process to finish.
+3. Click the **Rig** tab and make sure the **Animation Type** is set to **Humanoid**.
 
-![](https://i.imgur.com/tejviLO.gif)
+![](https://i.imgur.com/awkEZnq.gif)
 
-4. Use the **Scale Tool** to adjust the height of the model.
+4. Click **Configure** to open the Avatar Configuration.
 
-![](https://i.imgur.com/IbKfcRa.gif)
+![](https://i.imgur.com/h9W1Snm.gif)
 
-5. Click the **VRM0** tab in the top menu, then click **Export to VRM 0.x**
-6. Click the **Make T-Pose** button, then click **Export**
+5. Make sure all the finger bones are assigned properly.
 
-![](https://i.imgur.com/365FlDJ.gif)
+![](https://i.imgur.com/tOABroE.gif)
 
-7. Delete the model left in the scene (the one named **"\/"** + **_the name of the original model_**).
+6. Check that the **Jaw** bone is assigned to **None**.
 
-![](https://i.imgur.com/18CKMf2.gif)
+![](https://i.imgur.com/7xDLg7A.gif)
 
-8. Navigate to the Data folder of your model inside the **Avatars** folder. Open the **Exported** folder, then drag the exported model into the scene.
+7. Click **Apply** to save the changes.
 
-![](https://i.imgur.com/ws2LMGZ.gif)
+![](https://i.imgur.com/pnYAxdJ.gif)
+
+8. Click the **Materials** tab. Set the **Location** to **Use External Materials**, then click **Apply** to save the changes.
+
+![](https://i.imgur.com/yB5mr9L.gif)
+
+9. Drag the model into the scene and use the **Scale** tool to adjust the height.
+
+![](https://i.imgur.com/B9xeirA.gif)
+
+10. Drag the model back into the folder to create a prefab.
+
+![](https://i.imgur.com/ySPoa4L.gif)
+
+11. Click the **VRM0** tab in the top menu, then click **Export to VRM 0.x**. Click the **Make T-Pose** button, then click **Export**
+
+![](https://i.imgur.com/rI5NunT.gif)
+
+12. Delete the model left in the scene (the one named **"\/"** + **_the name of the original model_**).
+
+![](https://i.imgur.com/yCzcgMQ.gif)
+
+13. Navigate to the Data folder of your model inside the **Avatars** folder. Open the **Exported** folder, then drag the exported model into the scene.
+
+![](https://i.imgur.com/RFK87lj.gif)
 
 ## Customization
 
 1. Make sure the model is selected in the **Hierarchy**.
 2. Use the **Eye Height** slider in the **VRoid Avatar Metadata** script to adjust the height of the camera. Make sure the eyes fall right between the 2 green lines.
 
-![](https://i.imgur.com/U66safF.gif)
+![](https://i.imgur.com/aIcetjq.gif)
 
 2. Use the **Voice** dropdown menu to set the voice the model will use. **Default** will use the gender the player selected during profile creation.
 
-![](https://i.imgur.com/B5tnLi3.gif)
+![](https://i.imgur.com/9TII5wU.gif)
 
 3. Click **Overrides** and **Apply All** to save the changes.
 
-![](https://i.imgur.com/QnDWQVA.gif)
+![](https://i.imgur.com/bpMrIaj.gif)
+
+
+
+
 ## Uploading (optional, but recommended)
 You can upload the model to an online server that allows other players to see it even if they haven't downloaded it themselves. They still can't use it or save it if you haven't shared the file with them.
 1. Make sure the model is selected in the **Hierarchy**.
