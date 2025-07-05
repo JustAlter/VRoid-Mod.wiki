@@ -8,3 +8,6 @@ You need to install this Unity Editor version
 ![](https://i.imgur.com/2jcrtML.png)
 
 ![](https://i.imgur.com/hNCZMuW.png)
+
+Open the **VRoidConverter** scene inside the **Scenes** folder.
+![](https://i.imgur.com/CUxw3ky.png)
