@@ -64,8 +64,50 @@
 
 ![](https://i.imgur.com/bpMrIaj.gif)
 
+## Springbones
 
+You can add springbones to make objects sway, such as tails, hair, clothing, etc.
 
+1. Hide the **Reference** object.
+
+![](https://i.imgur.com/qdOBwDD.gif)
+
+2. In the model hierarchy, click the **SpringManager** object.
+
+![](https://i.imgur.com/2UqBupg.gif)
+
+3. Navigate to the bones you want to add springbones to, in this case I will use the bones that form the cape.
+
+![](https://i.imgur.com/9clm1Fd.gif)
+
+4. Drag each bone to the **Root Bones** area in the **V Roid Spring Bone** script.
+
+![](https://i.imgur.com/fc9G0vu.gif)
+
+5. Navigate to the parts of the body that should collide with the cape, in this case the torso and the hips. 
+6. Add a **V Roid Spring Bone Collider Group** script to each bone that should have a collider.
+
+![](https://i.imgur.com/ruYyTkJ.gif)
+
+7. Adjust the parameters on each collider.
+
+![](https://i.imgur.com/LCacYub.gif)
+
+8. Click on the **SpringManager** object and drag each collider you created to the **Collider Groups** area.
+
+![](https://i.imgur.com/GKpLItR.gif)
+
+9. Repeat the process for every springbone group you want to create.
+
+![](https://i.imgur.com/ir5XhSL.gif)
+
+10. Click **Overrides** and **Apply All** to save the changes.
+
+![](https://i.imgur.com/Wd2eEEy.gif)
+
+11. Turn on the **Reference** object.
+
+![](https://i.imgur.com/4Dtjyzm.gif)
 
 ## Uploading (optional, but recommended)
 You can upload the model to an online server that allows other players to see it even if they haven't downloaded it themselves. They still can't use it or save it if you haven't shared the file with them.
