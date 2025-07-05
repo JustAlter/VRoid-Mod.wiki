@@ -64,7 +64,7 @@
 
 ![](https://i.imgur.com/bpMrIaj.gif)
 
-## Springbones
+## Springbones (optional)
 
 You can add springbones to make objects sway, such as tails, hair, clothing, etc.
 
@@ -116,18 +116,19 @@ You can upload the model to an online server that allows other players to see it
 3. Click **Upload**.
 4. Wait for the process to finish, then click **Close**.
 
-![](https://i.imgur.com/LdtP6vr.gif)
+![](https://i.imgur.com/X60UclD.gif)
+
 ## Exporting
 1. Make sure the model is selected in the **Hierarchy**.
 2. Click the **VRM0** tab in the top menu.
 3. Click **Export**.
 4. Wait for the process to finish, then click **Close**.
 
-![](https://i.imgur.com/tyUbNYS.gif)
+![](https://i.imgur.com/8IAHIJE.gif)
 
-5. The model will be copied to the folder you defined before (by default, it will be inside the **_Converted** folder in the **Avatars **folder).
+5. The model will be copied to the **_Converted** folder in the **Avatars **folder.
 
-![](https://i.imgur.com/byz02qm.png)
+![](https://i.imgur.com/ClG2LrL.gif)
 
 6. Copy the avatar file to the **Avatars** folder of the mod.
 
