@@ -40,6 +40,17 @@
 3. Click **Overrides** and **Apply All** to save the changes.
 
 ![](https://i.imgur.com/QnDWQVA.gif)
+
+## MToon shader replacement
+
+You can automatically replace the shader VRoid models use by default (MToon) for one that looks much better (OmniShade).
+1. Make sure the model is selected in the **Hierarchy**.
+2. Click the **VRM0** tab in the top menu.
+3. Click **Change Shaders to OmniShade**.
+4. Click **Overrides** and **Apply All** to save the changes.
+
+![](https://i.imgur.com/Tf1D4n6.gif)
+
 ## Uploading (optional, but recommended)
 You can upload the model to an online server that allows other players to see it even if they haven't downloaded it themselves. They still can't use it or save it if you haven't shared the file with them.
 1. Make sure the model is selected in the **Hierarchy**.
