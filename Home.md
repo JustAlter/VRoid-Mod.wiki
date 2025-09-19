@@ -1,4 +1,4 @@
-Welcome to the VRoid-Mod wiki!
+Welcome to the Custom Avatars mod wiki!
 
 Please let each page fully load before reading!!!
 
